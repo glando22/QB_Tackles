@@ -1,0 +1,30 @@
+[
+    {
+        "qb": {
+            "espn_id": "4433970",
+            "sleeper_id": "11565",
+            "name": "J.J. McCarthy",
+            "nfl_team": "New York Giants"
+        },
+        "owner": {
+            "user_id": "1130158221546770432",
+            "display_name": "JoshyyyBoy",
+            "team_name": "SEAHAWK (tua on my) D",
+            "roster_id": 4
+        },
+        "opponent": {
+            "user_id": "471449004316553216",
+            "display_name": "Donny514",
+            "team_name": "Aubrey\u2019s Third Leg",
+            "roster_id": 8
+        },
+        "week": 11,
+        "year": "2026",
+        "game_id": "401873069",
+        "count": 1,
+        "points": 0,
+        "impact": "Benched",
+        "team_points": 85.5,
+        "opp_points": 129.96
+    }
+]

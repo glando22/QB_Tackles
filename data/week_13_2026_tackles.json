@@ -1,0 +1,86 @@
+[
+    {
+        "qb": {
+            "espn_id": "4360310",
+            "sleeper_id": "7523",
+            "name": "Trevor Lawrence",
+            "nfl_team": "Jacksonville Jaguars"
+        },
+        "owner": {
+            "user_id": "1131781541379682304",
+            "display_name": "sdotlindsay",
+            "team_name": "To Infinity and Bijan",
+            "roster_id": 10
+        },
+        "opponent": {
+            "user_id": "1000064656527921152",
+            "display_name": "cdot25",
+            "team_name": "WILSONNNNNNN (RIP)",
+            "roster_id": 6
+        },
+        "week": 13,
+        "year": "2026",
+        "game_id": "401873100",
+        "count": 1,
+        "points": 25,
+        "impact": "No affect",
+        "team_points": 116.76,
+        "opp_points": 94.32
+    },
+    {
+        "qb": {
+            "espn_id": "3918298",
+            "sleeper_id": "4984",
+            "name": "Josh Allen",
+            "nfl_team": "Buffalo Bills"
+        },
+        "owner": {
+            "user_id": "1130158221546770432",
+            "display_name": "JoshyyyBoy",
+            "team_name": "SEAHAWK (tua on my) D",
+            "roster_id": 4
+        },
+        "opponent": {
+            "user_id": "1130229940500324352",
+            "display_name": "macormacker",
+            "team_name": "Sun Darts",
+            "roster_id": 5
+        },
+        "week": 13,
+        "year": "2026",
+        "game_id": "401873105",
+        "count": 1,
+        "points": 25,
+        "impact": "LMAOOO STILL LOST",
+        "team_points": 57.38,
+        "opp_points": 87.38
+    },
+    {
+        "qb": {
+            "espn_id": "4432577",
+            "sleeper_id": "9758",
+            "name": "C.J. Stroud",
+            "nfl_team": "Houston Texans"
+        },
+        "owner": {
+            "user_id": "1131993619793076224",
+            "display_name": "klewist4",
+            "team_name": "Gibbs Free Energy",
+            "roster_id": 11
+        },
+        "opponent": {
+            "user_id": "1132002455375671296",
+            "display_name": "saschneider1515",
+            "team_name": "Cooking with Gas",
+            "roster_id": 12
+        },
+        "week": 13,
+        "year": "2026",
+        "game_id": "401873107",
+        "count": 1,
+        "points": 25,
+        "impact": "No affect",
+        "team_points": 121.42,
+        "opp_points": 107.62
+    }
+]
